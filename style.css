@@ -1,0 +1,197 @@
+:root {
+--bg:#050505;
+--text:#eaeaea;
+--gold:#d4af37;
+}
+
+body {
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:var(--bg);
+color:var(--text);
+text-align:center;
+overflow-x:hidden;
+}
+
+#intro {
+position:fixed;
+inset:0;
+background:#000;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:999;
+animation:introOut 5s forwards;
+}
+
+.intro-inner {
+text-align:center;
+}
+
+.arabic {
+font-size:40px;
+color:var(--gold);
+opacity:0;
+animation:fadeIn 2s 0.5s forwards;
+}
+
+.translation {
+margin-top:20px;
+font-size:14px;
+opacity:0;
+animation:fadeIn 2s 1.8s forwards;
+}
+
+@keyframes introOut {
+0%{opacity:1;}
+80%{opacity:1;}
+100%{opacity:0;pointer-events:none;}
+}
+
+@keyframes fadeIn {
+to{opacity:1;}
+}
+
+#stars {
+position:fixed;
+top:0;
+left:0;
+z-index:-1;
+}
+
+.top-bar {
+position:fixed;
+top:15px;
+right:15px;
+display:flex;
+gap:10px;
+z-index:10;
+}
+
+.top-bar button {
+background:#111;
+color:#fff;
+border:1px solid #333;
+padding:8px 12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.logo {
+margin-top:80px;
+}
+
+header {
+padding:40px 20px 60px;
+}
+
+header h1 {
+font-size:88px;
+font-weight:300;
+letter-spacing:8px;
+text-shadow:0 0 30px rgba(255,255,255,0.15);
+}
+
+header p {
+margin-top:25px;
+opacity:0.75;
+letter-spacing:1px;
+}
+
+.quote {
+font-size:22px;
+font-style:italic;
+padding:60px 20px;
+min-height:60px;
+}
+
+.journey {
+padding:120px 20px;
+font-size:26px;
+line-height:1.8;
+}
+
+.journey p {
+margin:40px 0;
+opacity:0.85;
+}
+
+.calligraphy {
+margin:140px auto;
+font-size:34px;
+letter-spacing:3px;
+opacity:0.25;
+}
+
+.calendar {
+padding:80px 20px;
+}
+
+.days {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(60px,1fr));
+gap:15px;
+max-width:600px;
+margin:auto;
+}
+
+.days div {
+padding:15px;
+border:1px solid #333;
+border-radius:8px;
+}
+
+.audio-btn {
+position:fixed;
+bottom:20px;
+right:20px;
+background:#111;
+border:1px solid #333;
+color:#fff;
+padding:12px;
+border-radius:50%;
+cursor:pointer;
+}
+
+footer {
+padding:40px;
+font-size:14px;
+opacity:0.6;
+}
+#citySelect {
+  margin: 20px auto 40px;
+  padding: 8px 12px;
+  background:#111;
+  color:#fff;
+  border:1px solid #333;
+  border-radius:6px;
+}
+
+.day-modal {
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.85);
+  display:none;
+  justify-content:center;
+  align-items:center;
+  z-index:20;
+}
+
+.day-box {
+  background:#070707;
+  border:1px solid #333;
+  padding:30px;
+  max-width:320px;
+  border-radius:14px;
+}
+
+.day-box h3 {
+  margin-bottom:20px;
+  color:var(--gold);
+}
+
+.day-box .dua {
+  margin-top:20px;
+  font-style:italic;
+  opacity:0.85;
+}

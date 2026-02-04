@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Ramazan</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- INTRO CEREMONIALE -->
+<div id="intro">
+    <div class="intro-inner">
+        <div class="arabic">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>
+        <div class="translation">Me emrin e Allahut, Mëshiruesit, Mëshirëplotit</div>
+    </div>
+</div>
+
+<canvas id="stars"></canvas>
+
+<!-- TOP CONTROLS -->
+<div class="top-bar">
+    <button onclick="toggleLanguage()">SQ / EN</button>
+    <button onclick="toggleDarkMode()">🌙</button>
+</div>
+
+<!-- LOGO -->
+<div class="logo">
+<svg width="70" height="70" viewBox="0 0 100 100">
+<path d="M60 10 A40 40 0 1 0 60 90 A30 30 0 1 1 60 10" fill="#d4af37"/>
+<circle cx="72" cy="28" r="4" fill="#d4af37"/>
+</svg>
+</div>
+
+<!-- HERO -->
+<header>
+<h1 id="title">Ramazan</h1>
+<p id="subtitle">Një muaj për të pastruar zemrën</p>
+</header>
+
+<!-- LIVING TEXT -->
+<section class="quote">
+<p id="livingText"></p>
+</section>
+
+<!-- SPIRITUAL JOURNEY -->
+<section class="journey">
+<p>Ramazani nuk vjen për trupin.</p>
+<p>Vjen për zemrën.</p>
+<p>Vjen për heshtjen që humbëm.</p>
+<p>Vjen për faljen që e shtymë.</p>
+</section>
+
+<!-- CALLIGRAPHY -->
+<div class="calligraphy">
+ٱللَّٰهُ نُورُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ
+</div>
+
+<!-- CALENDAR -->
+<section class="calendar">
+    <select id="citySelect">
+  <option value="tirana">Tiranë</option>
+  <option value="durres">Durrës</option>
+  <option value="shkoder">Shkodër</option>
+  <option value="prishtina">Prishtinë</option>
+</select>
+
+<div id="dayModal" class="day-modal">
+  <div class="day-box">
+    <h3 id="dayTitle"></h3>
+    <p><strong>Syfyr:</strong> <span id="syfyr"></span></p>
+    <p><strong>Iftar:</strong> <span id="iftar"></span></p>
+    <p><strong>Sabah:</strong> <span id="fajr"></span></p>
+    <p><strong>Aksham:</strong> <span id="maghrib"></span></p>
+    <p class="dua" id="dua"></p>
+  </div>
+</div>
+
+<h2 id="calendarTitle">Ramazani – 30 ditë</h2>
+<div class="days" id="calendar"></div>
+</section>
+
+<!-- AUDIO -->
+<audio id="duaAudio" loop>
+<source src="dua.mp3" type="audio/mpeg">
+</audio>
+<button class="audio-btn" onclick="toggleAudio()">🔊</button>
+
+<footer>
+<p>Një përvojë shpirtërore digjitale për Ramazanin nga Erind Roci</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
